@@ -32,7 +32,14 @@
   • Backend – .NET Core · Java Spring Boot
   • Database – SQL Server 
 
----
+## Certs & Badges
+
+<a href="https://certdirectory.io/profile/babatunde-olowojolu?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/babatunde-olowojolu.svg?style=card&theme=dark">
+    <img alt="Babatunde Olowojolu on CertDirectory" src="https://certdirectory.io/badge/babatunde-olowojolu.svg?style=card">
+  </picture>
+</a>
 
 ## 🐍 Contribution Snake
 
